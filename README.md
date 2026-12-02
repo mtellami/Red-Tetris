@@ -65,6 +65,8 @@ flowchart LR
     Scores <-->|Read and write| Volume
 ```
 
+Local development requires Node.js 26 or later. CI and the Docker image use Node.js 26.
+
 One root `package.json` and lockfile cover the whole app. The client and server import game rules and protocol types from `game/`.
 
 - `client/` contains the React SPA, Vite configuration, and browser entry point `client/index.html`. It builds `index.html`, `bundle.js`, and static assets into `client/dist/`.
