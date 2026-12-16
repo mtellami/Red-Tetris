@@ -26,8 +26,8 @@
     "build:client": "vite build client"
   },
   "devDependencies": {
-    "@heroui/react": "^3.2.8",
-    "@heroui/styles": "^3.2.8",
+    "@heroui/react": "^3.2.9",
+    "@heroui/styles": "^3.2.9",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/react": "^16.3.3",
